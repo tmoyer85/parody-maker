@@ -1,0 +1,5 @@
+# Google Drive configuration for parody-maker
+# Copy this file to drive.conf and replace the placeholder IDs with your own Drive folder IDs.
+DRIVE_ANTIGRAVITY_ID="YOUR_PARENT_FOLDER_ID"
+DRIVE_ROOT_NAME="Parody-Maker"
+DRIVE_ROOT_ID="YOUR_PARODY_MAKER_FOLDER_ID"

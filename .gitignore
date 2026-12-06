@@ -1,0 +1,32 @@
+# Virtual environment & Python bytecode
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Personal Drive configuration (use drive.conf.example as template)
+drive.conf
+
+# Models, weights & vendor checkouts
+models/
+vendor/
+
+# Per-song workspaces, media inputs/outputs & test artifacts
+projects/
+input/
+work/
+output/
+test/
+
+# Common large media / weight / log files
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.pth
+*.index
+*.pt
+*.th
+*.log
+.DS_Store
