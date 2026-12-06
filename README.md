@@ -1,3 +1,5 @@
+![Parody Maker Banner](assets/banner.png)
+
 # Parody Maker — 100% Local CLI AI Audio Parody Pipeline (Raspberry Pi 5, CPU-Only)
 
 A headless, 100% CLI-based AI audio parody studio designed to run **CPU-only on an 8 GB Raspberry Pi 5 (ARM64 Debian/Raspberry Pi OS)** — no NVIDIA GPU, no cloud compute fees, and no WebUI required.
@@ -36,7 +38,7 @@ sudo apt update && sudo apt install -y ffmpeg libsndfile1 libportaudio2 soundstr
 
 Clone and run `./setup.sh` (creates Python 3.12 `.venv`, installs CPU PyTorch + Demucs + RVC deps, and downloads `hubert_base.pt` & `rmvpe.pt` into `models/base/`):
 ```bash
-git clone <your-repo-url> parody-maker
+git clone https://github.com/tmoyer85/parody-maker.git
 cd parody-maker
 ./setup.sh
 ./smoke_test.sh   # generates a 20 s dummy sine-wave test and verifies trimming, Demucs & FFmpeg
